@@ -2140,7 +2140,11 @@ function uploadFile(file) {
 
 6. **ServiceNow Tutorial Playlist**
    - https://www.youtube.com/playlist?list=PLrmQ9R9YkZmvGlU6zRVvtwQVndoXkvP0O
+  
+7. **Call UI Script from UI Page**
+   - https://www.youtube.com/watch?v=iW0Q3xSMzBY
 
+     
 ### Cheat Sheets & Quick References
 
 1. **ServiceNow Developer Cheat Sheet (PDF)**
