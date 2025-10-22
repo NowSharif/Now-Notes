@@ -2102,6 +2102,9 @@ function uploadFile(file) {
 
 3. **David McDonald - GlideModal Usage**
    - https://davidmac.pro/posts/2022-02-08-glidemodal/
+  
+4. **Aakash Garg @ Medium - Introduction To ServiceNow — Jelly Scripting**
+   - https://medium.com/@aakashgarg3108/introduction-to-servicenow-jelly-scripting-509a51c64147
 
 ### GitHub Resources
 
